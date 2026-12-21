@@ -1,6 +1,5 @@
 .venv
 *.json
-.env
 .pyc
 __pycache__/
 
@@ -16,3 +15,5 @@ test_yolo.py
 image/
 
 *.jpg
+config.bat
+node_modules

@@ -57,6 +57,8 @@ async def process_image(file: UploadFile = File(None), url: str = Form(None)):
     except Exception as e:
         import traceback
 
+import utils.transport
+import utils.session
         print(traceback.format_exc())
         return JSONResponse(
             status_code=500, content={"detail": "Failed to process image", "cause": f"{str(e)}"}
